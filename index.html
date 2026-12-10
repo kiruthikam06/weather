@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weatherly | Live Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-app">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>Weatherly<span>.</span></h1>
+            <p>Discover the weather around you</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                >
+
+                <button id="searchBtn">
+                    Search
+                </button>
+            </div>
+
+            <p id="errorMessage" class="error-message"></p>
+
+            <p id="loadingMessage" class="loading-message">
+                Loading weather data...
+            </p>
+
+        </section>
+
+        <!-- Current Weather -->
+        <section class="current-weather" id="currentWeather">
+
+            <div class="weather-info">
+
+                <div class="city-info">
+                    <h2 id="cityName">Chennai</h2>
+                    <p id="date">Current Weather</p>
+                </div>
+
+                <div class="temperature">
+                    <h1 id="temperature">--°C</h1>
+                    <p id="weatherCondition">Search for a city</p>
+                </div>
+
+            </div>
+
+            <div class="weather-icon">
+                <img
+                    id="weatherIcon"
+                    src="https://openweathermap.org/img/wn/01d@2x.png"
+                    alt="Weather Icon"
+                >
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Wind Speed</h3>
+                    <p id="windSpeed">-- m/s</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 5 Day Forecast -->
+        <section class="forecast-section">
+
+            <h2>5-Day Forecast</h2>
+
+            <div class="forecast-container" id="forecastContainer">
+
+                <div class="forecast-card">
+                    <p>Day 1</p>
+                    <img src="" alt="Weather">
+                    <h3>--°C</h3>
+                    <p>Weather</p>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Day 2</p>
+                    <img src="" alt="Weather">
+                    <h3>--°C</h3>
+                    <p>Weather</p>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Day 3</p>
+                    <img src="" alt="Weather">
+                    <h3>--°C</h3>
+                    <p>Weather</p>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Day 4</p>
+                    <img src="" alt="Weather">
+                    <h3>--°C</h3>
+                    <p>Weather</p>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Day 5</p>
+                    <img src="" alt="Weather">
+                    <h3>--°C</h3>
+                    <p>Weather</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Weatherly © 2026 | Live Weather Dashboard</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
